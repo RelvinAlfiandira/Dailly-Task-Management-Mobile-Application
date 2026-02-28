@@ -1,0 +1,7 @@
+com.example.tugasakhir-pngs-0 C:\project\tugasakhir\android\build\generated\res\pngs\release
+com.example.tugasakhir-resValues-1 C:\project\tugasakhir\android\build\generated\res\resValues\release
+com.example.tugasakhir-packageReleaseResources-2 C:\project\tugasakhir\android\build\intermediates\incremental\release\packageReleaseResources\merged.dir
+com.example.tugasakhir-packageReleaseResources-3 C:\project\tugasakhir\android\build\intermediates\incremental\release\packageReleaseResources\stripped.dir
+com.example.tugasakhir-merged_res-4 C:\project\tugasakhir\android\build\intermediates\merged_res\release
+com.example.tugasakhir-main-5 C:\project\tugasakhir\android\src\main\res
+com.example.tugasakhir-release-6 C:\project\tugasakhir\android\src\release\res
